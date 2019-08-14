@@ -8,10 +8,10 @@ api.User[0].name = 'Tom';
 ```
 
 ## Update a number
-To increment the age of a person your code might look like one of theese:
+To increment the age of a person Mike your code might look like one of theese:
 ```
-var person = api.Person[0];
-person.age ++;
-person.age += 1;
-person.age = person.age + 1;
+var mike = api.Person[0];
+mike.age ++;
+mike.age += 1;
+mike.age = person.age + 1;
 ```
