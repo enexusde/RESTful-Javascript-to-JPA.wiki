@@ -1,5 +1,3 @@
-It is easy to read a string from an table.
-
 ## First row of a table
 Assuming you have a table `User` and like to get the name of the first user. (After successfull setup-procedure)
 
