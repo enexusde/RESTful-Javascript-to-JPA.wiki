@@ -1,4 +1,4 @@
-If you have a Website and a Java/JPA WebApp you might modify database entitys quick and easy.
+If you have a Website and a Java/JPA WebApp you might modify database entities quick and easy.
 
 Furthermore you like to transport requests and changes throu an RESTful interface.
 
