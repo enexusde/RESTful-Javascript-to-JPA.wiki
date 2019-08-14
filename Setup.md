@@ -25,3 +25,11 @@ public class DefaultStringSerializer implements StringSerializer {
 	}
 }
 ```
+
+Finally add the script to your application:
+
+```<script src="jms/jsm.js"></script>```
+
+Now you are able to build the JavaScript API:
+
+`var api = build(jsm, 'jms/');`
