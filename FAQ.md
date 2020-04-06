@@ -1,0 +1,1 @@
+Q: I get a "No qualifying bean of type 'de.e_nexus.web.jpa.js.JSMapperHandler' available"-exception
