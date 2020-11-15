@@ -33,3 +33,11 @@ If you like to set lucky-numbers of a user your code might look like this:
 ```
 api.User[0].luckyNumbers= [4,12,48];
 ```
+## Add new rows
+To add a new row to the database you have to use the `push` method.
+
+```
+api.User.push({firstname:'Max',lastname:'Mustermann'});
+api.User.push({firstname:'Max',lastname:'Mustermann'}, callback);
+var user = api.User.push({firstname:'Max',lastname:'Mustermann'});
+```
