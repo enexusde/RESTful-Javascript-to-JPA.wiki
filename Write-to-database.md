@@ -39,5 +39,6 @@ To add a new row to the database you have to use the `push` method.
 ```
 api.User.push({firstname:'Max',lastname:'Mustermann'});
 api.User.push({firstname:'Max',lastname:'Mustermann'}, callback);
-var user = api.User.push({firstname:'Max',lastname:'Mustermann'});
+var userNo = api.User.push({firstname:'Max',lastname:'Mustermann'});
+
 ```
