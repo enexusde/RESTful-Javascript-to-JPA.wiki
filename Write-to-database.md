@@ -50,3 +50,13 @@ var salNo = api.Salutation.load(salId);
 api.Person.push({firstName:'Tom', surName:'Dow', salutation: salNo});
 ```
 
+
+### Delete an entity
+To delete an entity from the database you could use the remove() method.
+```
+api.Person[0].remove();
+```
+You could add a callback:
+```
+api.Person[0].remove(function(){});
+```
